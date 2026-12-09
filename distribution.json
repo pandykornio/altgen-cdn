@@ -711,16 +711,6 @@
           }
         },
         {
-          "id": "generated.forgemod:connector:2.0.0-beta.17+1.21.1-full@jar",
-          "name": "Connector",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 4573244,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/connector-2.0.0-beta.17+1.21.1-full.jar",
-            "MD5": "b3e451facbf76338a06d765e7d1c7e9c"
-          }
-        },
-        {
           "id": "generated.forgemod:corpse:1.21.1-1.1.22@jar",
           "name": "Corpse",
           "type": "ForgeMod",
@@ -1031,16 +1021,6 @@
           }
         },
         {
-          "id": "generated.forgemod:iris:1.8.14-beta.1+mc1.21.1@jar",
-          "name": "Iris",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 2540723,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
-            "MD5": "6b68276a6718656ec476cfac69dfe013"
-          }
-        },
-        {
           "id": "generated.forgemod:irons_lib:1.21.1-2.4.0@jar",
           "name": "Iron's Lib",
           "type": "ForgeMod",
@@ -1208,36 +1188,6 @@
             "size": 12141510,
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/mca-neoforge-7.7.36-beta.3+1.21.1.jar",
             "MD5": "b3d798850f82a17a87ce7a71ba3c2ce2"
-          }
-        },
-        {
-          "id": "generated.forgemod:mebahel:creatures-draugr-3.0.23-fabric-1.21.1@jar",
-          "name": "Mebahel",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 8773497,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/mebahel-creatures-draugr-3.0.23-fabric-1.21.1.jar",
-            "MD5": "f0321f949fc6fea723f3182e01404c0c"
-          }
-        },
-        {
-          "id": "generated.forgemod:mebahel:elder-scrolls-core-1.4.5-fabric-1.21.1@jar",
-          "name": "Mebahel",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3077446,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/mebahel-elder-scrolls-core-1.4.5-fabric-1.21.1.jar",
-            "MD5": "1425140b67238d8cdefaf603a592498a"
-          }
-        },
-        {
-          "id": "generated.forgemod:mebahels:api-1.2.2-fabric-1.21.1@jar",
-          "name": "Mebahels",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 235511,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/mebahels-api-1.2.2-fabric-1.21.1.jar",
-            "MD5": "433444ce1d113bbfb6c28abe782622eb"
           }
         },
         {
@@ -1461,16 +1411,6 @@
           }
         },
         {
-          "id": "generated.forgemod:sodium:0.8.13+mc1.21.1@jar",
-          "name": "Sodium",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1292934,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/sodium-neoforge-0.8.13+mc1.21.1.jar",
-            "MD5": "c2bc7287841c29e25ce553baae1700a0"
-          }
-        },
-        {
           "id": "generated.forgemod:sol_valheim:1.4.7@jar",
           "name": "SOL: Valheim",
           "type": "ForgeMod",
@@ -1558,6 +1498,72 @@
             "size": 5060926,
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/yeons-bites-and-sips-neoforge-1.21.1-1.3.1.jar",
             "MD5": "92b47c2a63ef6d931db8ceb2be3c7498"
+          }
+        },
+        {
+          "id": "connector-2.0.0-beta.17+1.21.1-full.jar",
+          "name": "connector-2.0.0-beta.17+1.21.1-full.jar",
+          "type": "File",
+          "artifact": {
+            "size": 4573244,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/mods/connector-2.0.0-beta.17+1.21.1-full.jar",
+            "MD5": "b3e451facbf76338a06d765e7d1c7e9c",
+            "path": "mods/connector-2.0.0-beta.17+1.21.1-full.jar"
+          }
+        },
+        {
+          "id": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+          "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+          "type": "File",
+          "artifact": {
+            "size": 2540723,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+            "MD5": "6b68276a6718656ec476cfac69dfe013",
+            "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "mebahel-creatures-draugr-3.0.23-fabric-1.21.1.jar",
+          "name": "mebahel-creatures-draugr-3.0.23-fabric-1.21.1.jar",
+          "type": "File",
+          "artifact": {
+            "size": 8773497,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/mods/mebahel-creatures-draugr-3.0.23-fabric-1.21.1.jar",
+            "MD5": "f0321f949fc6fea723f3182e01404c0c",
+            "path": "mods/mebahel-creatures-draugr-3.0.23-fabric-1.21.1.jar"
+          }
+        },
+        {
+          "id": "mebahel-elder-scrolls-core-1.4.5-fabric-1.21.1.jar",
+          "name": "mebahel-elder-scrolls-core-1.4.5-fabric-1.21.1.jar",
+          "type": "File",
+          "artifact": {
+            "size": 3077446,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/mods/mebahel-elder-scrolls-core-1.4.5-fabric-1.21.1.jar",
+            "MD5": "1425140b67238d8cdefaf603a592498a",
+            "path": "mods/mebahel-elder-scrolls-core-1.4.5-fabric-1.21.1.jar"
+          }
+        },
+        {
+          "id": "mebahels-api-1.2.2-fabric-1.21.1.jar",
+          "name": "mebahels-api-1.2.2-fabric-1.21.1.jar",
+          "type": "File",
+          "artifact": {
+            "size": 235511,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/mods/mebahels-api-1.2.2-fabric-1.21.1.jar",
+            "MD5": "433444ce1d113bbfb6c28abe782622eb",
+            "path": "mods/mebahels-api-1.2.2-fabric-1.21.1.jar"
+          }
+        },
+        {
+          "id": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+          "name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+          "type": "File",
+          "artifact": {
+            "size": 1292934,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+            "MD5": "c2bc7287841c29e25ce553baae1700a0",
+            "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
           }
         }
       ]
