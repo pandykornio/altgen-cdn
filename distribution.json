@@ -571,46 +571,6 @@
           }
         },
         {
-          "id": "generated.forgemod:altgenafk:1.0.0@jar",
-          "name": "AltGenAFK",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 49783,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/altgenafk-1.0.0.jar",
-            "MD5": "a6d20592c4db01fb09a37e13461e359e"
-          }
-        },
-        {
-          "id": "generated.forgemod:altgencombat:1.0.0@jar",
-          "name": "AltGenCombat",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 106298,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/altgencombat-1.0.0.jar",
-            "MD5": "73a0dc93f6dc06a202305d488c911bfc"
-          }
-        },
-        {
-          "id": "generated.forgemod:altgenhoteles:1.0.0@jar",
-          "name": "AltGenHoteles",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 348274,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/altgenhoteles-1.0.0.jar",
-            "MD5": "9f918e1148b2987752b7567c5ffc792a"
-          }
-        },
-        {
-          "id": "generated.forgemod:altgeninventario:1.0.0@jar",
-          "name": "AltGenInventario",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 121139,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/altgeninventario-1.0.0.jar",
-            "MD5": "142a440f37f47935c5f6ce515d346bfb"
-          }
-        },
-        {
           "id": "generated.forgemod:architectury:13.0.12@jar",
           "name": "Architectury",
           "type": "ForgeMod",
@@ -688,16 +648,6 @@
             "size": 150820,
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/bounty_hunt_reforged-1.1.jar",
             "MD5": "ddf450fe31a6f539f32a26b3a3f27248"
-          }
-        },
-        {
-          "id": "generated.forgemod:cinematictinkers:1.0.0@jar",
-          "name": "CinematicTinkers",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 232050,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/cinematictinkers-1.21.1-1.0.0.jar",
-            "MD5": "631b9598420fa3569d1ab17d61060d42"
           }
         },
         {
@@ -828,16 +778,6 @@
             "size": 958842,
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/effortlessbuilding-4.2+1.21.1.jar",
             "MD5": "30e7c0829052456a9361726e7cb2404b"
-          }
-        },
-        {
-          "id": "generated.forgemod:elementary_races:4.0.0@jar",
-          "name": "Elementary RPG",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 14675112,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/elementary_races-4.0.0.jar",
-            "MD5": "4becc9108f2ee4eb4f1a332b78dd48a3"
           }
         },
         {
@@ -1211,16 +1151,6 @@
           }
         },
         {
-          "id": "generated.forgemod:pueblovivo:1.27.2@jar",
-          "name": "MisionesAltGen",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 4067059,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/misionesaltgen-1.27.2.jar",
-            "MD5": "080ff8b801a3328ad957b8142cbfbb89"
-          }
-        },
-        {
           "id": "generated.forgemod:modernfix:5.28.0+mc1.21.1@jar",
           "name": "ModernFix",
           "type": "ForgeMod",
@@ -1381,16 +1311,6 @@
           }
         },
         {
-          "id": "generated.forgemod:questboard:1.0.0@jar",
-          "name": "QuestBoard",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 590095,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/required/questboard-1.0.0.jar",
-            "MD5": "b2746581c8d784a359a340b79e97a477"
-          }
-        },
-        {
           "id": "generated.forgemod:rhino:2101.2.7-build.85@jar",
           "name": "Rhino",
           "type": "ForgeMod",
@@ -1501,6 +1421,86 @@
           }
         },
         {
+          "id": "altgen.vault:altgenafk:1.0.0@jar.enc",
+          "name": "altgenafk (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 49811,
+            "MD5": "a8c992a91df57eac0d3c0da005ede11f",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/altgenafk-1.0.0.jar.enc"
+          }
+        },
+        {
+          "id": "altgen.vault:altgencombat:1.0.0@jar.enc",
+          "name": "altgencombat (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 106326,
+            "MD5": "1066b792d5964d8170afc642aa53f22b",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/altgencombat-1.0.0.jar.enc"
+          }
+        },
+        {
+          "id": "altgen.vault:altgenhoteles:1.0.0@jar.enc",
+          "name": "altgenhoteles (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 348302,
+            "MD5": "5415c5770b0bba9852beb38cebbd7658",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/altgenhoteles-1.0.0.jar.enc"
+          }
+        },
+        {
+          "id": "altgen.vault:altgeninventario:1.0.0@jar.enc",
+          "name": "altgeninventario (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 121167,
+            "MD5": "312377b2d4af540666440493015b5721",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/altgeninventario-1.0.0.jar.enc"
+          }
+        },
+        {
+          "id": "altgen.vault:cinematictinkers:1.21.1-1.0.0@jar.enc",
+          "name": "cinematictinkers (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 232078,
+            "MD5": "3e0c78fe3da9886392ce3c6e40f9f782",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/cinematictinkers-1.21.1-1.0.0.jar.enc"
+          }
+        },
+        {
+          "id": "altgen.vault:elementary_races:4.0.0@jar.enc",
+          "name": "elementary_races (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 14675140,
+            "MD5": "2a113933aa8207a3b0b9896bc317087d",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/elementary_races-4.0.0.jar.enc"
+          }
+        },
+        {
+          "id": "altgen.vault:misionesaltgen:1.27.2@jar.enc",
+          "name": "misionesaltgen (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4067087,
+            "MD5": "766d3d9d4f275dde1f210ed367098a0a",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/misionesaltgen-1.27.2.jar.enc"
+          }
+        },
+        {
+          "id": "altgen.vault:questboard:1.0.0@jar.enc",
+          "name": "questboard (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 590123,
+            "MD5": "b4da7d71cbfbacafc435305f88f56498",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/questboard-1.0.0.jar.enc"
+          }
+        },
+        {
           "id": "connector-2.0.0-beta.17+1.21.1-full.jar",
           "name": "connector-2.0.0-beta.17+1.21.1-full.jar",
           "type": "File",
@@ -1564,6 +1564,61 @@
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
             "MD5": "c2bc7287841c29e25ce553baae1700a0",
             "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "Fluid & Foolish 1.0.1.zip",
+          "name": "Fluid & Foolish 1.0.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1881476,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/resourcepacks/Fluid%20&%20Foolish%201.0.1.zip",
+            "MD5": "fd730903ca1ce7aed043249563186b97",
+            "path": "resourcepacks/Fluid & Foolish 1.0.1.zip"
+          }
+        },
+        {
+          "id": "Whimscape x Sophisticated_2.0.zip",
+          "name": "Whimscape x Sophisticated_2.0.zip",
+          "type": "File",
+          "artifact": {
+            "size": 241199,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/resourcepacks/Whimscape%20x%20Sophisticated_2.0.zip",
+            "MD5": "eed00aef3d8f743db11dfe351aa83a19",
+            "path": "resourcepacks/Whimscape x Sophisticated_2.0.zip"
+          }
+        },
+        {
+          "id": "Whimscape_1.20.2-1.21.11_r7.zip",
+          "name": "Whimscape_1.20.2-1.21.11_r7.zip",
+          "type": "File",
+          "artifact": {
+            "size": 6849227,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/resourcepacks/Whimscape_1.20.2-1.21.11_r7.zip",
+            "MD5": "965c51695860b67d829cd07d7ce1f13a",
+            "path": "resourcepacks/Whimscape_1.20.2-1.21.11_r7.zip"
+          }
+        },
+        {
+          "id": "Whimscape_Leaves_1.20-26.3_r1.zip",
+          "name": "Whimscape_Leaves_1.20-26.3_r1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 113090,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/resourcepacks/Whimscape_Leaves_1.20-26.3_r1.zip",
+            "MD5": "e10cc8c553eca7e255d2dd02e5321f33",
+            "path": "resourcepacks/Whimscape_Leaves_1.20-26.3_r1.zip"
+          }
+        },
+        {
+          "id": "Caztoon beta 2.3.zip",
+          "name": "Caztoon beta 2.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1999316,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/files/shaderpacks/Caztoon%20beta%202.3.zip",
+            "MD5": "689ec068548d7abf3d07a98b4c4d36f1",
+            "path": "shaderpacks/Caztoon beta 2.3.zip"
           }
         }
       ]
