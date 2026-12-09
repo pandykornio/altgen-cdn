@@ -1,0 +1,19 @@
+{
+  "$schema": "file:///C:/Users/pandy/OneDrive/Desktop/Launcherdefine/Nebula-master/NebulaRoot/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "AltGenStudio RPG",
+    "description": "Servidor RPG de fantasía en Minecraft 1.21.1 (NeoForge)",
+    "address": "tu.ip.o.dominio:25565",
+    "discord": {
+      "shortId": "AltGenStudio",
+      "largeImageText": "AltGenStudio RPG",
+      "largeImageKey": ""
+    },
+    "mainServer": true,
+    "autoconnect": false
+  },
+  "neoforge": {
+    "version": "21.1.268"
+  }
+}
