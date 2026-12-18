@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "moonlight:spawn_box",
+    "literalskyblock:vanta_black",
+    "literalskyblock:sky_block",
+    "literalskyblock:void_block",
+    "tacz:statue",
+    "sable_player_ragdoll:ragdoll_seat"
+  ]
+}

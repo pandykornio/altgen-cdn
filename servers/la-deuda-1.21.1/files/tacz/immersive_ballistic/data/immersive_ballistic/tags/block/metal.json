@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "tacz:gun_pegboard",
+    "tacz:glow_gun_pegboard",
+    "tacz:ammo_storage",
+    "tacz:ammo_storage_gold",
+    "tacz:ammo_storage_diamond",
+    "parkour:horizontal_bar",
+    "#c:storage_blocks/iron",
+    "#c:storage_blocks/copper"
+  ]
+}
