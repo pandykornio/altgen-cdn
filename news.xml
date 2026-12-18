@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>AltGenStudio - Noticias</title>
+        <link>https://github.com/pandykornio/altgen-cdn</link>
+        <atom:link href="https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/news.xml" rel="self" type="application/rss+xml"/>
+        <description>Novedades del launcher y del servidor AltGenStudio.</description>
+        <language>es-es</language>
+        <lastBuildDate>Fri, 18 Dec 2026 03:50:00 +0000</lastBuildDate>
+
+        <!-- Las noticias más recientes van arriba. Copia un <item> para añadir otra. -->
+        <item>
+            <title>Noticia de prueba</title>
+            <link>https://github.com/pandykornio/altgen-cdn</link>
+            <guid isPermaLink="false">altgen-news-2026-12-18-prueba</guid>
+            <pubDate>Fri, 18 Dec 2026 03:50:00 +0000</pubDate>
+            <dc:creator>Pandykornio</dc:creator>
+            <description><![CDATA[
+                <p>Prueba de conexión del sistema de noticias de AltGenStudio.</p>
+            ]]></description>
+        </item>
+        <item>
+            <title>¡Launcher v2.2.2 disponible!</title>
+            <link>https://github.com/pandykornio/altgen-cdn</link>
+            <guid isPermaLink="false">altgen-news-2026-12-17-launcher-v2.2.2</guid>
+            <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+            <dc:creator>Pandykornio</dc:creator>
+            <description><![CDATA[
+                <h2>¡Ya está aquí la versión 2.2.2!</h2>
+                <p>Esta actualización trae novedades al <strong>AltGenStudio Launcher</strong>:</p>
+                <ul>
+                    <li>Las skins elegidas en el launcher ahora se ven dentro del servidor.</li>
+                    <li>La pestaña de <strong>Noticias</strong> vuelve a funcionar.</li>
+                    <li>Correcciones y mejoras de estabilidad.</li>
+                </ul>
+                <p>¡Nos vemos en el servidor!</p>
+            ]]></description>
+        </item>
+    </channel>
+</rss>
