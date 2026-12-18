@@ -1426,7 +1426,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 49811,
-            "MD5": "a8c992a91df57eac0d3c0da005ede11f",
+            "MD5": "d162d6b115eabe0818076b07b8eb2782",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/altgenafk-1.0.0.jar.enc"
           }
         },
@@ -1436,7 +1436,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 106326,
-            "MD5": "1066b792d5964d8170afc642aa53f22b",
+            "MD5": "22e0ec0fab52f5d2a55e7cdb1f0bf20e",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/altgencombat-1.0.0.jar.enc"
           }
         },
@@ -1446,7 +1446,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 348302,
-            "MD5": "5415c5770b0bba9852beb38cebbd7658",
+            "MD5": "92490bed959845713b134a777184efbe",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/altgenhoteles-1.0.0.jar.enc"
           }
         },
@@ -1456,7 +1456,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 121167,
-            "MD5": "312377b2d4af540666440493015b5721",
+            "MD5": "602cf9077b2777b2277b1ff21274add5",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/altgeninventario-1.0.0.jar.enc"
           }
         },
@@ -1466,7 +1466,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 232078,
-            "MD5": "3e0c78fe3da9886392ce3c6e40f9f782",
+            "MD5": "f329a9d5cee8e794fb783aa442e5ea75",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/cinematictinkers-1.21.1-1.0.0.jar.enc"
           }
         },
@@ -1476,7 +1476,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 14675140,
-            "MD5": "2a113933aa8207a3b0b9896bc317087d",
+            "MD5": "2f92fda56a80cec0d009713cbda08cf7",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/elementary_races-4.0.0.jar.enc"
           }
         },
@@ -1486,7 +1486,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 4067087,
-            "MD5": "766d3d9d4f275dde1f210ed367098a0a",
+            "MD5": "44e8254be4547ec82e5d9293a2627703",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/misionesaltgen-1.27.2.jar.enc"
           }
         },
@@ -1496,7 +1496,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 590123,
-            "MD5": "b4da7d71cbfbacafc435305f88f56498",
+            "MD5": "60bacd954efda0b10a5e17013e5b850e",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/altgen-rpg-1.21.1/forgemods/vault/questboard-1.0.0.jar.enc"
           }
         },
@@ -2362,7 +2362,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 26931,
-            "MD5": "e7e12c8d1ff3c69924c46166a825d3cc",
+            "MD5": "6f32a32828abffee76aee1c2296397ec",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/vault/altgenskin-1.0.0.jar.enc"
           }
         },
@@ -2372,7 +2372,7 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 25359439,
-            "MD5": "be922550ae17edd74f570f70b10695a9",
+            "MD5": "47c53dbe906c261edc1104b8dee5d06b",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/vault/La_Deuda.jar.enc"
           }
         },
