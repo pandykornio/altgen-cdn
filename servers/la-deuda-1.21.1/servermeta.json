@@ -2,12 +2,12 @@
   "$schema": "file:///C:/Users/pandy/OneDrive/Desktop/Launcherdefine/Nebula-master/NebulaRoot/schemas/ServerMetaSchema.schema.json",
   "meta": {
     "version": "1.0.0",
-    "name": "Servidor de Testeo",
-    "description": "Servidor de pruebas de AltGenStudio en Minecraft 1.21.1 (NeoForge)",
+    "name": "La Deuda",
+    "description": "La Deuda: servidor de AltGenStudio en Minecraft 1.21.1 (NeoForge)",
     "address": "focacorp.grmnrt.com:26018",
     "discord": {
-      "shortId": "Testeo",
-      "largeImageText": "AltGenStudio - Servidor de Testeo",
+      "shortId": "La Deuda",
+      "largeImageText": "AltGenStudio - La Deuda",
       "largeImageKey": ""
     },
     "mainServer": false,

@@ -1625,15 +1625,15 @@
     },
     {
       "id": "la-deuda-1.21.1",
-      "name": "Servidor de Testeo",
-      "description": "Servidor de pruebas de AltGenStudio en Minecraft 1.21.1 (NeoForge)",
+      "name": "La Deuda",
+      "description": "La Deuda: servidor de AltGenStudio en Minecraft 1.21.1 (NeoForge)",
       "icon": null,
       "version": "1.0.0",
       "address": "focacorp.grmnrt.com:26018",
       "minecraftVersion": "1.21.1",
       "discord": {
-        "shortId": "Testeo",
-        "largeImageText": "AltGenStudio - Servidor de Testeo",
+        "shortId": "La Deuda",
+        "largeImageText": "AltGenStudio - La Deuda",
         "largeImageKey": ""
       },
       "mainServer": false,
