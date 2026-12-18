@@ -9,18 +9,26 @@
         <atom:link href="https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/news.xml" rel="self" type="application/rss+xml"/>
         <description>Novedades del launcher y del servidor AltGenStudio.</description>
         <language>es-es</language>
-        <lastBuildDate>Fri, 18 Dec 2026 03:50:00 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 05:15:00 +0000</lastBuildDate>
 
         <!-- Las noticias más recientes van arriba. Copia un <item> para añadir otra. -->
         <item>
-            <title>Noticia de prueba</title>
+            <title>¡Launcher v2.2.3 disponible!</title>
             <link>https://github.com/pandykornio/altgen-cdn</link>
-            <guid isPermaLink="false">altgen-news-2026-12-18-prueba</guid>
-            <pubDate>Fri, 18 Dec 2026 03:50:00 +0000</pubDate>
+            <guid isPermaLink="false">altgen-news-2026-12-18-launcher-v2.2.3</guid>
+            <pubDate>Fri, 18 Dec 2026 05:15:00 +0000</pubDate>
             <dc:creator>Pandykornio</dc:creator>
-            <enclosure url="test-prueba.png" type="image/png" length="139587"/>
+            <enclosure url="test-launcher.png" type="image/png" length="249965"/>
             <description><![CDATA[
-                <p>Prueba de conexión del sistema de noticias de AltGenStudio.</p>
+                <h2>¡Ya está aquí la versión 2.2.3!</h2>
+                <p>Novedades de esta actualización del <strong>AltGenStudio Launcher</strong>:</p>
+                <ul>
+                    <li>Nuevo diseño de <strong>Noticias</strong> en lista desplegable con miniaturas.</li>
+                    <li>Animaciones de estado para el servidor (ECG / línea plana) y Mojang.</li>
+                    <li>Textos actualizados con la identidad de AltGenStudio.</li>
+                    <li>Soporte para el servidor de testeo y mejoras visuales.</li>
+                </ul>
+                <p>¡Nos vemos en el servidor!</p>
             ]]></description>
         </item>
         <item>
