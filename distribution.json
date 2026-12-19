@@ -2217,16 +2217,6 @@
           }
         },
         {
-          "id": "generated.forgemod:immersive_ballistic:1.4-ALPHA-8@jar",
-          "name": "Immersive Ballistic",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 7790470,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/immersive_ballistic-neoforge-1.4-ALPHA-8+1.21.1.jar",
-            "MD5": "f15c1d614e85a0d1a7f780f340680b41"
-          }
-        },
-        {
           "id": "generated.forgemod:kotlinforforge:5.13.0-all@jar",
           "name": "Kotlinforforge",
           "type": "ForgeMod",
@@ -2287,6 +2277,16 @@
           }
         },
         {
+          "id": "generated.forgemod:skinlayers3d:1.12.0@jar",
+          "name": "3d-Skin-Layers",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1905793,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+            "MD5": "3fe01fd2da3dd5aabc94bbc3fcc5ce54"
+          }
+        },
+        {
           "id": "generated.forgemod:tacz:1.2.0-hotfix2@jar",
           "name": "Timeless & Classics Guns: Zero",
           "type": "ForgeMod",
@@ -2294,26 +2294,6 @@
             "size": 68563537,
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
             "MD5": "dd5fa24834eb78ee938b0e07b5ecdd64"
-          }
-        },
-        {
-          "id": "generated.forgemod:taczpackupgrader:2.1.3@jar",
-          "name": "TaCZ Pack Upgrader",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1704774,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/tacz-pack-upgrader-2.1.3.jar",
-            "MD5": "948459cd9f0acf37454652aea35d4e87"
-          }
-        },
-        {
-          "id": "generated.forgemod:tacztweaks:3.0.0-alpha.11+1.21.1-neoforge@jar",
-          "name": "TaCZ Tweaks",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 4337309,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/tacz-tweaks-3.0.0-alpha.11-1.21.1-neoforge.jar",
-            "MD5": "c6d288f822486779ebddd00c3914f494"
           }
         },
         {
@@ -2371,8 +2351,8 @@
           "name": "La_Deuda (privado)",
           "type": "ForgeMod",
           "artifact": {
-            "size": 25359439,
-            "MD5": "47c53dbe906c261edc1104b8dee5d06b",
+            "size": 25368548,
+            "MD5": "0509eebb491240f744ecb4267387ef79",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/vault/La_Deuda.jar.enc"
           }
         },
