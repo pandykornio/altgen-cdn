@@ -2217,6 +2217,16 @@
           }
         },
         {
+          "id": "generated.forgemod:icys_better_horses:2.1.8@jar",
+          "name": "Icy's Better Horses",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4090700,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/icys-better-horses-2.1.8-neo-1.21.1.jar",
+            "MD5": "9e9b7c92d99ee33bbc415cded7b3e0c4"
+          }
+        },
+        {
           "id": "generated.forgemod:kotlinforforge:5.13.0-all@jar",
           "name": "Kotlinforforge",
           "type": "ForgeMod",
@@ -2224,6 +2234,26 @@
             "size": 7364729,
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/kotlinforforge-5.13.0-all.jar",
             "MD5": "4aa3558b0dde2f035fa5288505093e56"
+          }
+        },
+        {
+          "id": "generated.forgemod:livingwind:1.5.1@jar",
+          "name": "Living Wind",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 20913676,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/LivingWind-NeoForge-1.21.1-v1.5.1.jar",
+            "MD5": "e299429509ebcc01beff1cd0d01424f5"
+          }
+        },
+        {
+          "id": "generated.forgemod:modonomicon:1.123.4@jar",
+          "name": "Modonomicon",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2434121,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/modonomicon-1.21.1-neoforge-1.123.4.jar",
+            "MD5": "981e1c5b16a2e11827a84f90fbaa8ba7"
           }
         },
         {
@@ -2257,13 +2287,13 @@
           }
         },
         {
-          "id": "generated.forgemod:sable_player_ragdoll:0.7.2@jar",
+          "id": "generated.forgemod:sable_player_ragdoll:0.8.0@jar",
           "name": "Sable Ragdolls",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1433160,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/sable_player_ragdoll-1.21.1-0.7.2.jar",
-            "MD5": "8870cf1fcedfec46264e81d8994510f3"
+            "size": 1543621,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/sable_player_ragdoll-1.21.1-0.8.0.jar",
+            "MD5": "1a81cba9f68bfaa968c45c69f9ec6aa6"
           }
         },
         {
@@ -2351,8 +2381,8 @@
           "name": "La_Deuda (privado)",
           "type": "ForgeMod",
           "artifact": {
-            "size": 25368548,
-            "MD5": "0509eebb491240f744ecb4267387ef79",
+            "size": 25471749,
+            "MD5": "701b5bebcbc5a663976ef491a990d6ce",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/vault/La_Deuda.jar.enc"
           }
         },
