@@ -9,9 +9,29 @@
         <atom:link href="https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/news.xml" rel="self" type="application/rss+xml"/>
         <description>Novedades del launcher y del servidor AltGenStudio.</description>
         <language>es-es</language>
-        <lastBuildDate>Fri, 18 Dec 2026 05:15:00 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 14:00:00 +0000</lastBuildDate>
 
         <!-- Las noticias más recientes van arriba. Copia un <item> para añadir otra. -->
+        <item>
+            <title>AltGenStudio Launcher v2.2.6 ya disponible</title>
+            <guid isPermaLink="false">altgen-news-2026-12-20-launcher-v2.2.6</guid>
+            <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+            <dc:creator>Pandykornio</dc:creator>
+            <description><![CDATA[
+                <h2>¡Ya está aquí la versión 2.2.6!</h2>
+                <p>Novedades de esta actualización del <strong>AltGenStudio Launcher</strong>:</p>
+                <ul>
+                    <li>Nuevo indicador visual de actualización pendiente: contorno rojo animado que sigue el borde del procesador AG, con aviso al pasar el cursor.</li>
+                    <li>Nueva pantalla de carga con el procesador v2.2.6 aislado e icono de alta resolución.</li>
+                    <li>Controles de RAM (mínima y máxima) en <strong>Ajustes → Java</strong> corregidos y alineados al píxel.</li>
+                    <li>Limpieza de la pestaña <strong>Acerca de</strong>: nuevo logo, sección de Derechos reservados y eliminación de accesos de desarrollo.</li>
+                    <li>Inicio de sesión simplificado: solo cuentas de Microsoft, sin cuentas heredadas de Mojang.</li>
+                    <li>Selector de servidor más limpio y animaciones mejoradas en la barra de estado y el texto principal.</li>
+                </ul>
+                <p>Si ya tienes el launcher instalado, se actualizará automáticamente sin necesidad de volver a descargarlo.</p>
+                <p>¡Nos vemos en el servidor!</p>
+            ]]></description>
+        </item>
         <item>
             <title>¡Launcher v2.2.3 disponible!</title>
             <link>https://github.com/pandykornio/altgen-cdn</link>
