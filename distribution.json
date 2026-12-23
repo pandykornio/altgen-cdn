@@ -2367,6 +2367,26 @@
           }
         },
         {
+          "id": "altgen.vault:altgenhosting:1.0.0@jar.enc",
+          "name": "altgenhosting (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 138343,
+            "MD5": "9e76b1fd429b3abb0fd3e86709b2de31",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/vault/altgenhosting-1.0.0.jar.enc"
+          }
+        },
+        {
+          "id": "altgen.vault:altgenminecraft:1.0.0@jar.enc",
+          "name": "altgenminecraft (privado)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3442132,
+            "MD5": "d9d1ee3f72816a5ee0b1c6ec96c6d906",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/vault/altgenminecraft-1.0.0.jar.enc"
+          }
+        },
+        {
           "id": "altgen.vault:altgenskin:1.0.0@jar.enc",
           "name": "altgenskin (privado)",
           "type": "ForgeMod",
@@ -2377,13 +2397,13 @@
           }
         },
         {
-          "id": "altgen.vault:la_deuda:0.0.0@jar.enc",
-          "name": "La_Deuda (privado)",
+          "id": "altgen.vault:ladeuda:0.0.0@jar.enc",
+          "name": "LaDeuda (privado)",
           "type": "ForgeMod",
           "artifact": {
-            "size": 25471749,
-            "MD5": "701b5bebcbc5a663976ef491a990d6ce",
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/vault/La_Deuda.jar.enc"
+            "size": 25552757,
+            "MD5": "737545159589fcde830f83f8aaf07ca1",
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/vault/LaDeuda.jar.enc"
           }
         },
         {
