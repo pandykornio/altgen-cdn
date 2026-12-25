@@ -2199,16 +2199,6 @@
           }
         },
         {
-          "id": "generated.forgemod:customskinloader_universal:15.2@jar",
-          "name": "CustomSkinLoader_Universal",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 224975,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/CustomSkinLoader_Universal-15.2.jar",
-            "MD5": "29caa483ff0b3683f3e29459a4ec2520"
-          }
-        },
-        {
           "id": "generated.forgemod:dummmmmmy:1.21-2.1.2@jar",
           "name": "MmmMmmMmmMmm",
           "type": "ForgeMod",
