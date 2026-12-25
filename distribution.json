@@ -2199,6 +2199,16 @@
           }
         },
         {
+          "id": "generated.forgemod:customskinloader_universal:15.2@jar",
+          "name": "CustomSkinLoader_Universal",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 224975,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/required/CustomSkinLoader_Universal-15.2.jar",
+            "MD5": "29caa483ff0b3683f3e29459a4ec2520"
+          }
+        },
+        {
           "id": "generated.forgemod:dummmmmmy:1.21-2.1.2@jar",
           "name": "MmmMmmMmmMmm",
           "type": "ForgeMod",
@@ -2413,8 +2423,8 @@
           "name": "LaDeuda (privado)",
           "type": "ForgeMod",
           "artifact": {
-            "size": 25552757,
-            "MD5": "737545159589fcde830f83f8aaf07ca1",
+            "size": 26053096,
+            "MD5": "101aff0763379f1cecbe805fb9179dcb",
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/forgemods/vault/LaDeuda.jar.enc"
           }
         },
@@ -2423,9 +2433,9 @@
           "name": "default-options.txt",
           "type": "File",
           "artifact": {
-            "size": 5571,
+            "size": 5594,
             "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/files/default-options.txt",
-            "MD5": "6148d0aa3444a92d966d4b6a020efdcb",
+            "MD5": "ed1ff4aac08e368a54cb4664086fe8c3",
             "path": "default-options.txt"
           }
         },
