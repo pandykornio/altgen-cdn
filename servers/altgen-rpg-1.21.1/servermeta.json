@@ -11,7 +11,13 @@
       "largeImageKey": "gemini_generated_image_1_"
     },
     "mainServer": true,
-    "autoconnect": false
+    "autoconnect": false,
+    "javaOptions": {
+      "ram": {
+        "recommended": 6144,
+        "minimum": 3072
+      }
+    }
   },
   "neoforge": {
     "version": "21.1.268"

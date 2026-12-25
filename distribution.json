@@ -22,6 +22,12 @@
       },
       "mainServer": true,
       "autoconnect": false,
+      "javaOptions": {
+        "ram": {
+          "recommended": 6144,
+          "minimum": 3072
+        }
+      },
       "modules": [
         {
           "id": "net.neoforged:neoforge:21.1.268:universal@jar",
@@ -1638,6 +1644,12 @@
       },
       "mainServer": false,
       "autoconnect": false,
+      "javaOptions": {
+        "ram": {
+          "recommended": 6144,
+          "minimum": 3072
+        }
+      },
       "modules": [
         {
           "id": "net.neoforged:neoforge:21.1.268:universal@jar",
@@ -2407,14 +2419,14 @@
           }
         },
         {
-          "id": "options.txt",
-          "name": "options.txt",
+          "id": "default-options.txt",
+          "name": "default-options.txt",
           "type": "File",
           "artifact": {
-            "size": 4961,
-            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/files/options.txt",
-            "MD5": "bb8df8d6d8f1062c512d44a7e96d2b76",
-            "path": "options.txt"
+            "size": 5571,
+            "url": "https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/servers/la-deuda-1.21.1/files/default-options.txt",
+            "MD5": "6148d0aa3444a92d966d4b6a020efdcb",
+            "path": "default-options.txt"
           }
         },
         {
