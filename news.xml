@@ -9,9 +9,29 @@
         <atom:link href="https://raw.githubusercontent.com/pandykornio/altgen-cdn/main/news.xml" rel="self" type="application/rss+xml"/>
         <description>Novedades del launcher y del servidor AltGenStudio.</description>
         <language>es-es</language>
-        <lastBuildDate>Sun, 20 Dec 2026 14:00:00 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 14:00:00 +0000</lastBuildDate>
 
         <!-- Las noticias más recientes van arriba. Copia un <item> para añadir otra. -->
+        <item>
+            <title>AltGenStudio Launcher v2.2.7 ya disponible</title>
+            <guid isPermaLink="false">altgen-news-2026-12-24-launcher-v2.2.7</guid>
+            <pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+            <dc:creator>Pandykornio</dc:creator>
+            <description><![CDATA[
+                <h2>¡Ya está aquí la versión 2.2.7!</h2>
+                <p>Una actualización centrada en que descargar e iniciar el juego sea más fiable:</p>
+                <ul>
+                    <li>Descargas más estables: si la conexión se corta o el servidor no responde, el launcher reintenta en lugar de quedarse esperando.</li>
+                    <li>Progreso real: la barra ya no se queda parada en torno al 80%.</li>
+                    <li>Corregidos los cuelgues al llegar al 100% sin que se abriera el juego. Si algo falla, ahora se explica el motivo.</li>
+                    <li>Nuevo archivo <strong>launcher.log</strong> para ayudarnos a resolver problemas; se abre desde <strong>Ajustes → Launcher</strong>.</li>
+                    <li>Un solo control de RAM en <strong>Ajustes → Java</strong>, con la cantidad recomendada para cada instancia y ajustada a tu PC.</li>
+                    <li>Tus opciones de Minecraft (teclas, gráficos y sonido) ya no se restablecen al iniciar La Deuda.</li>
+                </ul>
+                <p>No tienes que descargar nada: el launcher se actualiza automáticamente.</p>
+                <p>¡Nos vemos en el servidor!</p>
+            ]]></description>
+        </item>
         <item>
             <title>AltGenStudio Launcher v2.2.6 ya disponible</title>
             <guid isPermaLink="false">altgen-news-2026-12-20-launcher-v2.2.6</guid>
